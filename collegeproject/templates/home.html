@@ -1,0 +1,27 @@
+```html
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="{% static 'CSS/style.css' %}">
+</head>
+
+<body>
+
+    <h2>Welcome to Home Page</h2>
+
+    <p>This is my first Django website.</p>
+
+    <div class="images">
+
+        <img src="{% static 'image/logo.png' %}" alt="College Logo">
+
+        <img src="{% static 'image/girl.png' %}" alt="Student Image">
+
+    </div>
+
+</body>
+</html>
+```

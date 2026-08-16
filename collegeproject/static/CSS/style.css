@@ -1,0 +1,21 @@
+
+body {
+    background-color: lightblue;
+    text-align: center;
+}
+
+h2 {
+    color: red;
+}
+
+p {
+    color: black;
+}
+
+.images img {
+    display: block;
+    width: 400px;
+    height: auto;
+    margin: 20px auto;
+}
+
